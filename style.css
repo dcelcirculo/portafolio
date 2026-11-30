@@ -599,3 +599,43 @@ ul{ margin:0; padding:0; list-style:none; }
   .skills{ grid-template-columns: 1fr 1fr; }
   .badges{ grid-template-columns: 1fr; }
 }
+
+/* ============ PROJECT GROUPS ============ */
+.projects__group{
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-top: 2.6rem;
+  margin-bottom: 0.35rem;
+}
+.projects__group:first-of-type{ margin-top: 1.4rem; }
+.projects__group-desc{
+  color: var(--text-muted);
+  margin-top: 0;
+  margin-bottom: 1.1rem;
+  font-size: 0.95rem;
+}
+.projects__group + .projects{ margin-top: 1.1rem; }
+.projects--grid{
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.2rem;
+}
+.projects--grid .project{ padding: 1.6rem; }
+@media (max-width: 860px){
+  .projects--grid{ grid-template-columns: 1fr; }
+}
+.tag--muted{
+  background: var(--border);
+  color: var(--text-muted);
+}
+.project__foot{
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem 1.2rem;
+  margin-top: 1.1rem;
+}
+.project__stack{ flex-wrap: wrap; }

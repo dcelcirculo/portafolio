@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=20261019b">
+<link rel="stylesheet" href="style.css?v=20261130">
 </head>
 <body>
 
@@ -45,7 +45,7 @@
       <p class="eyebrow" data-i18n="hero.eyebrow">// hola, soy</p>
       <h1 class="hero__name">Carolina<br>Gil Rojas</h1>
       <p class="hero__role" data-i18n="hero.role">Backend Developer en formación</p>
-      <p class="hero__lede" data-i18n="hero.lede">Estudiante de Ingeniería de Software, quinto semestre. Construyo aplicaciones backend con Python (FastAPI) y Java (Spring Boot), con frontends en React y despliegue en Docker. Hoy desarrollo software real para clientes.</p>
+      <p class="hero__lede" data-i18n="hero.lede">Estudiante de Ingeniería de Software, quinto semestre. Construyo aplicaciones backend con Python (FastAPI) y Java (Spring Boot), con frontends en React y despliegue en Docker. Hoy desarrollo software real para pequeños negocios desde mi agencia, Vektova AI Agency.</p>
       <div class="hero__actions">
         <a href="#proyectos" class="btn btn--primary" data-i18n="hero.btnProjects">Ver proyectos</a>
         <a href="#contacto" class="btn btn--ghost" data-i18n="hero.btnContact">Contáctame</a>
@@ -92,6 +92,7 @@
         </ul>
         <p data-i18n="about.p2">Me enfoco en construir aplicaciones backend sólidas, con arquitectura en capas y buenas prácticas, y estoy ampliando ese conocimiento hacia inteligencia artificial y desarrollo móvil.</p>
         <p data-i18n="about.p3">Antes de programar trabajé cerca de 20 años en contabilidad, administración y comercio exterior en empresas familiares en Colombia. Por eso construyo software pensando en cómo lo usa de verdad un negocio: inventarios, ventas, facturación y operación diaria.</p>
+        <p data-i18n-html="about.p4">Hoy trabajo como fundadora de <a href="https://vektova.com" target="_blank" rel="noopener"><strong>Vektova AI Agency</strong></a>, donde desarrollo sitios, plataformas y automatizaciones con IA para pequeños negocios, sobre todo latinos en Estados Unidos.</p>
       </div>
     </div>
   </section>
@@ -122,6 +123,7 @@
           <span class="chip">PostgreSQL</span>
           <span class="chip">SQLite</span>
           <span class="chip">SQL</span>
+          <span class="chip">Cloudflare D1</span>
         </div>
       </div>
       <div class="skills__group">
@@ -133,6 +135,7 @@
           <span class="chip">Tailwind CSS</span>
           <span class="chip">Flutter</span>
           <span class="chip">Dart</span>
+          <span class="chip">JavaScript</span>
         </div>
       </div>
       <div class="skills__group">
@@ -142,6 +145,9 @@
           <span class="chip">OCR · Tesseract</span>
           <span class="chip" data-i18n="skills.ml">Machine Learning (fundamentos)</span>
           <span class="chip">Data Science</span>
+          <span class="chip">Claude API</span>
+          <span class="chip" data-i18n="skills.agents">Agentes de IA</span>
+          <span class="chip" data-i18n="skills.stt">Voz a texto local (Parakeet)</span>
         </div>
       </div>
       <div class="skills__group">
@@ -152,6 +158,10 @@
           <span class="chip">Selenium</span>
           <span class="chip" data-i18n="skills.pdf">Generación de PDF</span>
           <span class="chip">Webhooks</span>
+          <span class="chip">Stripe</span>
+          <span class="chip">Resend</span>
+          <span class="chip">WhatsApp Cloud API</span>
+          <span class="chip">Telegram</span>
         </div>
       </div>
       <div class="skills__group">
@@ -165,6 +175,10 @@
           <span class="chip">Vitest</span>
           <span class="chip">Git</span>
           <span class="chip">GitHub</span>
+          <span class="chip">Cloudflare Workers</span>
+          <span class="chip">D1 · R2</span>
+          <span class="chip">Cloudflare Tunnel</span>
+          <span class="chip">Playwright</span>
         </div>
       </div>
     </div>
@@ -185,22 +199,23 @@
   <section class="section section--alt" id="proyectos">
     <p class="eyebrow" data-i18n="projects.eyebrow">// 04 · proyectos</p>
     <h2 class="section__title" data-i18n="projects.title">Proyectos</h2>
-    <p class="section__subtitle" data-i18n="projects.subtitle">Software real para clientes y de uso propio, más proyectos académicos. El código de los proyectos reales es privado porque maneja datos de clientes.</p>
+    <p class="section__subtitle" data-i18n="projects.subtitle">Software real para clientes, productos propios y proyectos académicos. El código de los proyectos reales es privado porque maneja datos de clientes.</p>
 
+    <h3 class="projects__group" data-i18n="group.client">Para clientes</h3>
+    <p class="projects__group-desc" data-i18n="group.client.desc">Desarrollos a la medida que hoy usan negocios reales.</p>
     <div class="projects">
-
       <article class="project">
         <div class="project__meta">
-          <span class="tag tag--client" data-i18n="projects.client">Proyecto para cliente</span>
+          <span class="tag tag--live" data-i18n="tag.live">En producción</span>
           <span class="project__index">01</span>
         </div>
-        <h3 class="project__title" data-i18n="projects.p4.title">Sistema de Inventario y Ventas · Esmeralda Makeup</h3>
-        <p class="project__desc" data-i18n="projects.p4.desc">Producto web instalable que licencio a pequeñas empresas: cada cliente lo tiene en su propio servidor, con su dominio y su base de datos. Primer cliente: Esmeralda Makeup, que compra en Estados Unidos y vende en Guatemala.</p>
+        <h3 class="project__title" data-i18n="pr.esm.title">Sistema de Inventario y Ventas · Esmeralda Makeup</h3>
+        <p class="project__desc" data-i18n="pr.esm.desc">Producto web instalable que licencio a pequeñas empresas: cada cliente lo tiene en su propio servidor, con su dominio y su base de datos. En producción desde noviembre de 2026 para Esmeralda Makeup, que compra en Estados Unidos y vende en Guatemala.</p>
         <ul class="project__features">
-          <li data-i18n="projects.p4.f1">Un solo código para todos los clientes; monedas, impuestos, logo y numeración se configuran desde la interfaz.</li>
-          <li data-i18n="projects.p4.f2">Módulos adicionales que se activan con una licencia firmada digitalmente.</li>
-          <li data-i18n="projects.p4.f3">Ventas en USD y GTQ, costo promedio y escaneo de códigos de barras con la cámara del celular.</li>
-          <li data-i18n="projects.p4.f4">Pantallas de vendedoras pensadas primero para celular; despliegue con HTTPS automático.</li>
+          <li data-i18n="pr.esm.f1">Un solo código para todos los clientes; monedas, impuestos, logo y numeración se configuran desde la interfaz.</li>
+          <li data-i18n="pr.esm.f2">Módulos adicionales (pedidos con anticipo y abonos, descuentos, reportes, tipo de cambio automático) que se activan con una licencia firmada digitalmente.</li>
+          <li data-i18n="pr.esm.f3">Roles de dueña, vendedoras y bodega: cada uno ve solo lo suyo; las vendedoras solo ven quetzales.</li>
+          <li data-i18n="pr.esm.f4">Escaneo de códigos de barras con la cámara del celular y pantallas pensadas primero para celular.</li>
         </ul>
         <div class="project__stack">
           <span class="pill">Python</span>
@@ -212,21 +227,67 @@
           <span class="pill">Docker</span>
           <span class="pill">Caddy</span>
         </div>
-        <span class="project__private" data-i18n="projects.private">🔒 Código privado</span>
+        <div class="project__foot"><span class="project__private" data-i18n="projects.private">🔒 Código privado</span></div>
       </article>
-
       <article class="project">
         <div class="project__meta">
-          <span class="tag tag--client" data-i18n="projects.client">Proyecto para cliente</span>
+          <span class="tag tag--live" data-i18n="tag.live">En producción</span>
           <span class="project__index">02</span>
         </div>
-        <h3 class="project__title" data-i18n="projects.p5.title">Sistema Contable Local</h3>
-        <p class="project__desc" data-i18n="projects.p5.desc">Sistema de contabilidad y facturación a la medida para un cliente: un pequeño negocio de servicios en Estados Unidos. Funciona sin internet, en la red local, y se usa desde la computadora o el celular.</p>
+        <h3 class="project__title" data-i18n="pr.vel.title">Viajando entre Letras · club de lectura</h3>
+        <p class="project__desc" data-i18n="pr.vel.desc">Página web y plataforma para un club de lectura virtual. La página presenta las charlas como un viaje en avión (pases de abordar, counter de check-in, pasaporte lector), y el panel reemplaza lo que la dueña del club llevaba a mano en Telegram.</p>
         <ul class="project__features">
-          <li data-i18n="projects.p5.f1">Captura de recibos con OCR y revisión humana antes de guardar cada transacción.</li>
-          <li data-i18n="projects.p5.f2">Facturas en PDF; al marcar una factura como pagada se crea el ingreso automáticamente.</li>
-          <li data-i18n="projects.p5.f3">Corte de caja, reportes para impuestos (JSON y CSV) e importación de extractos bancarios.</li>
-          <li data-i18n="projects.p5.f4">Refactor que unificó tres fuentes de datos en una sola arquitectura basada en transacciones.</li>
+          <li data-i18n="pr.vel.f1">Lecturas mensuales, inscripciones y correos automáticos con la guía y el acceso al grupo, que salen solo cuando la dueña los aprueba.</li>
+          <li data-i18n="pr.vel.f2">Pagos y abonos con saldo por lectora, recordatorios de cobro y contabilidad del club.</li>
+          <li data-i18n="pr.vel.f3">Bonos regalo, trueque de libros en vivo y generador de imágenes para redes.</li>
+          <li data-i18n="pr.vel.f4">Manual de marca y sistema de diseño propios; más de 550 pruebas automáticas.</li>
+        </ul>
+        <div class="project__stack">
+          <span class="pill">JavaScript</span>
+          <span class="pill">Cloudflare Workers</span>
+          <span class="pill">D1 (SQLite)</span>
+          <span class="pill">R2</span>
+          <span class="pill">Cron Triggers</span>
+          <span class="pill">Resend</span>
+          <span class="pill">Vitest</span>
+          <span class="pill">Playwright</span>
+        </div>
+        <div class="project__foot"><a href="https://viajandoentreletras.com" target="_blank" rel="noopener" class="project__link" data-i18n="pr.vel.link">Ver sitio ↗</a></div>
+      </article>
+      <article class="project">
+        <div class="project__meta">
+          <span class="tag tag--live" data-i18n="tag.live">En producción</span>
+          <span class="project__index">03</span>
+        </div>
+        <h3 class="project__title" data-i18n="pr.yuri.title">Styled by Yurihanna · web y agenda de citas</h3>
+        <p class="project__desc" data-i18n="pr.yuri.desc">Marca, página web bilingüe y agenda de citas para una estudiante de cosmetología en Vancouver, WA.</p>
+        <ul class="project__features">
+          <li data-i18n="pr.yuri.f1">Identidad completa: logo, manual de marca y kit con los valores de diseño para otros proveedores.</li>
+          <li data-i18n="pr.yuri.f2">Agenda real con panel para que ella maneje sus servicios y precios.</li>
+          <li data-i18n="pr.yuri.f3">Correos de confirmación automáticos y cancelación en línea hasta 24 horas antes.</li>
+          <li data-i18n="pr.yuri.f4">Herramienta para poner el logo en las fotos de Instagram, que luego se convirtió en Logo Stamp.</li>
+        </ul>
+        <div class="project__stack">
+          <span class="pill">JavaScript</span>
+          <span class="pill">Cloudflare Workers</span>
+          <span class="pill">D1 (SQLite)</span>
+          <span class="pill">Resend</span>
+          <span class="pill">HTML/CSS</span>
+        </div>
+        <div class="project__foot"><a href="https://styledbyyurihanna.com" target="_blank" rel="noopener" class="project__link" data-i18n="pr.yuri.link">Ver sitio ↗</a></div>
+      </article>
+      <article class="project">
+        <div class="project__meta">
+          <span class="tag tag--live" data-i18n="tag.live">En producción</span>
+          <span class="project__index">04</span>
+        </div>
+        <h3 class="project__title" data-i18n="pr.cont.title">Sistema Contable Local</h3>
+        <p class="project__desc" data-i18n="pr.cont.desc">Sistema de contabilidad y facturación a la medida para un cliente: un pequeño negocio de servicios en Estados Unidos. Funciona sin internet, en la red local, y se usa desde la computadora o el celular.</p>
+        <ul class="project__features">
+          <li data-i18n="pr.cont.f1">Captura de recibos con OCR y revisión humana antes de guardar cada transacción.</li>
+          <li data-i18n="pr.cont.f2">Facturas en PDF; al marcar una factura como pagada se crea el ingreso automáticamente.</li>
+          <li data-i18n="pr.cont.f3">Corte de caja, reportes para impuestos (JSON y CSV) e importación de extractos bancarios.</li>
+          <li data-i18n="pr.cont.f4">Refactor que unificó tres fuentes de datos en una sola arquitectura basada en transacciones.</li>
         </ul>
         <div class="project__stack">
           <span class="pill">Python</span>
@@ -240,21 +301,20 @@
           <span class="pill">Gmail API</span>
           <span class="pill">Docker</span>
         </div>
-        <span class="project__private" data-i18n="projects.private">🔒 Código privado</span>
+        <div class="project__foot"><span class="project__private" data-i18n="projects.private">🔒 Código privado</span></div>
       </article>
-
       <article class="project">
         <div class="project__meta">
-          <span class="tag tag--client" data-i18n="projects.client">Proyecto para cliente</span>
-          <span class="project__index">03</span>
+          <span class="tag tag--live" data-i18n="tag.live">En producción</span>
+          <span class="project__index">05</span>
         </div>
-        <h3 class="project__title">Interpreter Assistant</h3>
-        <p class="project__desc" data-i18n="projects.p6.desc">Plataforma a la medida para un cliente que trabaja como intérprete independiente. Empezó como un extractor de citas de los portales de las agencias y creció a un asistente de agenda y kilometraje.</p>
+        <h3 class="project__title" data-i18n="pr.interp.title">Interpreter Assistant</h3>
+        <p class="project__desc" data-i18n="pr.interp.desc">Plataforma a la medida para un cliente que trabaja como intérprete independiente. Empezó como un extractor de citas de los portales de las agencias y creció a un asistente de agenda y kilometraje.</p>
         <ul class="project__features">
-          <li data-i18n="projects.p6.f1">Extracción automática de citas de varias plataformas, con paginación y exportación a CSV, Google Sheets y webhooks.</li>
-          <li data-i18n="projects.p6.f2">Agenda automática que prioriza las citas según el ingreso.</li>
-          <li data-i18n="projects.p6.f3">Cálculo de millaje encadenado entre citas consecutivas.</li>
-          <li data-i18n="projects.p6.f4">Notificaciones por correo con plantillas HTML y acceso remoto seguro por Tailscale.</li>
+          <li data-i18n="pr.interp.f1">Extracción automática de citas de varias plataformas, con paginación y exportación a CSV, Google Sheets y webhooks.</li>
+          <li data-i18n="pr.interp.f2">Agenda automática que prioriza las citas según el ingreso.</li>
+          <li data-i18n="pr.interp.f3">Cálculo de millaje encadenado entre citas consecutivas.</li>
+          <li data-i18n="pr.interp.f4">Notificaciones por correo con plantillas HTML y acceso remoto seguro por Tailscale.</li>
         </ul>
         <div class="project__stack">
           <span class="pill">Python</span>
@@ -263,21 +323,162 @@
           <span class="pill">Webhooks</span>
           <span class="pill">Tailscale</span>
         </div>
-        <span class="project__private" data-i18n="projects.private">🔒 Código privado</span>
+        <div class="project__foot"><span class="project__private" data-i18n="projects.private">🔒 Código privado</span></div>
       </article>
+    </div>
 
+    <h3 class="projects__group" data-i18n="group.own">Productos propios · Vektova</h3>
+    <p class="projects__group-desc" data-i18n="group.own.desc">Herramientas que construí para mi agencia y mis negocios.</p>
+    <div class="projects projects--grid">
       <article class="project">
         <div class="project__meta">
-          <span class="tag tag--live" data-i18n="projects.inUse">En uso real</span>
-          <span class="project__index">04</span>
+          <span class="tag tag--live" data-i18n="tag.use">En uso</span>
+          <span class="project__index">06</span>
         </div>
-        <h3 class="project__title">Alacena</h3>
-        <p class="project__desc" data-i18n="projects.p3.desc">App de inventario de despensa y lista de mercado, organizada por pasillos de supermercado.</p>
+        <h3 class="project__title" data-i18n="pr.portal.title">Portal de clientes · Vektova</h3>
+        <p class="project__desc" data-i18n="pr.portal.desc">El portal con el que trabajo con mis clientes: les comparto cotizaciones, archivos y avances con un link privado, y llevo sus pagos.</p>
         <ul class="project__features">
-          <li data-i18n="projects.p3.f1">Escaneo de códigos de barras con la cámara y datos de Open Food Facts.</li>
-          <li data-i18n="projects.p3.f2">Lectura de recibos con OpenAI Vision, después de que Tesseract no funcionó con recibos térmicos.</li>
-          <li data-i18n="projects.p3.f3">Historial de precios por tienda y alertas de productos por vencer.</li>
-          <li data-i18n="projects.p3.f4">Migración completa de archivos Markdown a una capa SQL unificada.</li>
+          <li data-i18n="pr.portal.f1">Publicación de páginas, sitios completos, PDF y documentos con links que no se pueden adivinar, organizados por carpetas y con conteo de visitas.</li>
+          <li data-i18n="pr.portal.f2">Cotizaciones con numeración propia, extras opcionales y firma del cliente.</li>
+          <li data-i18n="pr.portal.f3">Pagos en cuotas con recibo en PDF listo para enviar por correo o WhatsApp.</li>
+        </ul>
+        <div class="project__stack">
+          <span class="pill">Python</span>
+          <span class="pill">FastAPI</span>
+          <span class="pill">SQLite</span>
+          <span class="pill">Jinja2</span>
+          <span class="pill">WeasyPrint</span>
+          <span class="pill">Docker</span>
+          <span class="pill">Cloudflare Tunnel</span>
+        </div>
+        <div class="project__foot"><span class="project__private" data-i18n="projects.private">🔒 Código privado</span></div>
+      </article>
+      <article class="project">
+        <div class="project__meta">
+          <span class="tag tag--live" data-i18n="tag.live">En producción</span>
+          <span class="project__index">07</span>
+        </div>
+        <h3 class="project__title" data-i18n="pr.logo.title">Logo Stamp</h3>
+        <p class="project__desc" data-i18n="pr.logo.desc">Aplicación web para poner tu logo en tus fotos en segundos. Nació de la herramienta que hice para Styled by Yurihanna.</p>
+        <ul class="project__features">
+          <li data-i18n="pr.logo.f1">La marca queda guardada: cada clienta tiene su link con su logo y sus colores ya cargados.</li>
+          <li data-i18n="pr.logo.f2">Formatos listos para post, cuadrado e historia; todo se procesa en el navegador.</li>
+        </ul>
+        <div class="project__stack">
+          <span class="pill">JavaScript</span>
+          <span class="pill">Canvas API</span>
+          <span class="pill">Cloudflare</span>
+        </div>
+        <div class="project__foot"><a href="https://logo.vektova.com" target="_blank" rel="noopener" class="project__link" data-i18n="pr.logo.link">Probar ↗</a></div>
+      </article>
+      <article class="project">
+        <div class="project__meta">
+          <span class="tag tag--live" data-i18n="tag.use">En uso</span>
+          <span class="project__index">08</span>
+        </div>
+        <h3 class="project__title" data-i18n="pr.agentes.title">Equipo de agentes de IA · InvitaYa</h3>
+        <p class="project__desc" data-i18n="pr.agentes.desc">Equipo de agentes que maneja la operación de mi tienda de invitaciones digitales en Etsy, con un panel donde apruebo cada paso.</p>
+        <ul class="project__features">
+          <li data-i18n="pr.agentes.f1">Agentes de tendencias, diseño, página web, redes sociales, publicación en Etsy y ventas, coordinados entre sí.</li>
+          <li data-i18n="pr.agentes.f2">El agente web diseña la página de cada colección, la prueba en el navegador y la revisa contra la tarjeta antes de entregarla.</li>
+          <li data-i18n="pr.agentes.f3">Calendario de redes con botón «Aprobar la semana» y borradores de Etsy que se publican solo con mi aprobación.</li>
+        </ul>
+        <div class="project__stack">
+          <span class="pill">Python</span>
+          <span class="pill">FastAPI</span>
+          <span class="pill">SQLAlchemy</span>
+          <span class="pill">SQLite</span>
+          <span class="pill">Claude API</span>
+          <span class="pill">Playwright</span>
+          <span class="pill">Pillow</span>
+          <span class="pill">ReportLab</span>
+          <span class="pill">Docker</span>
+        </div>
+        <div class="project__foot"><span class="project__private" data-i18n="projects.private">🔒 Código privado</span></div>
+      </article>
+      <article class="project">
+        <div class="project__meta">
+          <span class="tag tag--progress" data-i18n="tag.progress">En desarrollo</span>
+          <span class="project__index">09</span>
+        </div>
+        <h3 class="project__title" data-i18n="pr.juegos.title">Juegos de escape familiares · InvitaYa</h3>
+        <p class="project__desc" data-i18n="pr.juegos.desc">Cuatro juegos de escape digitales para jugar en familia en Navidad y Año Nuevo, con compra en línea y diploma al final.</p>
+        <ul class="project__features">
+          <li data-i18n="pr.juegos.f1">Compra con código de partida y cambio de pantalla seguro entre dispositivos.</li>
+          <li data-i18n="pr.juegos.f2">Panel para cambiar precios y días, crear regalos y ver las partidas.</li>
+          <li data-i18n="pr.juegos.f3">Diploma en PDF que se descarga al abrir el cofre final.</li>
+        </ul>
+        <div class="project__stack">
+          <span class="pill">JavaScript</span>
+          <span class="pill">Cloudflare Pages Functions</span>
+          <span class="pill">D1 (SQLite)</span>
+          <span class="pill">Stripe</span>
+          <span class="pill">Resend</span>
+          <span class="pill">jsPDF</span>
+          <span class="pill">Playwright</span>
+        </div>
+        <div class="project__foot"><span class="project__private" data-i18n="projects.private">🔒 Código privado</span></div>
+      </article>
+      <article class="project">
+        <div class="project__meta">
+          <span class="tag tag--progress" data-i18n="tag.proto">Prototipo</span>
+          <span class="project__index">10</span>
+        </div>
+        <h3 class="project__title" data-i18n="pr.voice.title">VoiceBridge</h3>
+        <p class="project__desc" data-i18n="pr.voice.desc">Transcripción y traducción en vivo inglés ↔ español que corre 100% en mi computador, sin enviar audio a la nube.</p>
+        <ul class="project__features">
+          <li data-i18n="pr.voice.f1">Detecta si se habla inglés o español y muestra la transcripción y la traducción sincronizadas.</li>
+          <li data-i18n="pr.voice.f2">Se usa desde el celular por una conexión privada de Tailscale.</li>
+        </ul>
+        <div class="project__stack">
+          <span class="pill">Python</span>
+          <span class="pill">FastAPI</span>
+          <span class="pill">WebSockets</span>
+          <span class="pill">NVIDIA Parakeet</span>
+          <span class="pill">sherpa-onnx</span>
+          <span class="pill">Argos Translate</span>
+          <span class="pill">Tailscale</span>
+        </div>
+        <div class="project__foot"><span class="project__private" data-i18n="projects.private">🔒 Código privado</span></div>
+      </article>
+      <article class="project">
+        <div class="project__meta">
+          <span class="tag tag--live" data-i18n="tag.use">En uso</span>
+          <span class="project__index">11</span>
+        </div>
+        <h3 class="project__title" data-i18n="pr.boveda.title">Bóveda</h3>
+        <p class="project__desc" data-i18n="pr.boveda.desc">Gestor de contraseñas local para guardar las claves y accesos de todos mis proyectos y clientes.</p>
+        <ul class="project__features">
+          <li data-i18n="pr.boveda.f1">Base de datos cifrada, contraseña maestra con Argon2 y sesión que se bloquea sola.</li>
+          <li data-i18n="pr.boveda.f2">Códigos de doble factor (TOTP), informe de salud de contraseñas y respaldos cifrados.</li>
+          <li data-i18n="pr.boveda.f3">Paquetes cifrados para entregar los accesos de un proyecto al cliente.</li>
+        </ul>
+        <div class="project__stack">
+          <span class="pill">Python</span>
+          <span class="pill">FastAPI</span>
+          <span class="pill">cryptography</span>
+          <span class="pill">Argon2</span>
+          <span class="pill">React</span>
+          <span class="pill">Vite</span>
+          <span class="pill">Docker</span>
+        </div>
+        <div class="project__foot"><span class="project__private" data-i18n="projects.private">🔒 Código privado</span></div>
+      </article>
+    </div>
+
+    <h3 class="projects__group" data-i18n="group.more">Uso personal y académicos</h3>
+    <div class="projects projects--grid">
+      <article class="project">
+        <div class="project__meta">
+          <span class="tag tag--live" data-i18n="tag.use">En uso</span>
+          <span class="project__index">12</span>
+        </div>
+        <h3 class="project__title" data-i18n="pr.alacena.title">Alacena</h3>
+        <p class="project__desc" data-i18n="pr.alacena.desc">App de inventario de despensa y lista de mercado, organizada por pasillos de supermercado.</p>
+        <ul class="project__features">
+          <li data-i18n="pr.alacena.f1">Escaneo de códigos de barras con la cámara y datos de Open Food Facts.</li>
+          <li data-i18n="pr.alacena.f2">Lectura de recibos con OpenAI Vision, después de que Tesseract no funcionó con recibos térmicos.</li>
+          <li data-i18n="pr.alacena.f3">Historial de precios por tienda y alertas de productos por vencer.</li>
         </ul>
         <div class="project__stack">
           <span class="pill">Python</span>
@@ -289,42 +490,39 @@
           <span class="pill">OpenAI API</span>
           <span class="pill">Docker</span>
         </div>
-        <span class="project__private" data-i18n="projects.private">🔒 Código privado</span>
+        <div class="project__foot"><span class="project__private" data-i18n="projects.private">🔒 Código privado</span></div>
       </article>
-
       <article class="project">
         <div class="project__meta">
-          <span class="tag tag--progress" data-i18n="projects.academic">Académico</span>
-          <span class="project__index">05</span>
+          <span class="tag tag--muted" data-i18n="tag.academic">Académico</span>
+          <span class="project__index">13</span>
         </div>
-        <h3 class="project__title">Hotel Management System</h3>
-        <p class="project__desc" data-i18n="projects.p1.desc">Sistema de gestión hotelera construido en Java con Spring Boot, siguiendo arquitectura en capas: entidades, repositorios, servicios y controladores. Incluye manejo de habitaciones, huéspedes, reservas y servicios adicionales.</p>
+        <h3 class="project__title" data-i18n="pr.hotel.title">Hotel Management System</h3>
+        <p class="project__desc" data-i18n="pr.hotel.desc">Sistema de gestión hotelera construido en Java con Spring Boot, siguiendo arquitectura en capas: entidades, repositorios, servicios y controladores. Incluye manejo de habitaciones, huéspedes, reservas y servicios adicionales.</p>
         <div class="project__stack">
           <span class="pill">Java</span>
           <span class="pill">Spring Boot</span>
-          <span class="pill" data-i18n="projects.layeredArch">Arquitectura en capas</span>
+          <span class="pill">JPA</span>
         </div>
         <div class="project__layers" aria-hidden="true">
           <span>Entity</span><span class="arrow">→</span><span>Repository</span><span class="arrow">→</span><span>Service</span><span class="arrow">→</span><span>Controller</span>
         </div>
-        <a href="https://github.com/dcelcirculo/hotelsystem" target="_blank" rel="noopener" class="project__link" data-i18n="projects.viewRepo">Ver repositorio ↗</a>
+        <div class="project__foot"><a href="https://github.com/dcelcirculo/hotelsystem" target="_blank" rel="noopener" class="project__link" data-i18n="pr.hotel.link">Ver repositorio ↗</a></div>
       </article>
-
       <article class="project">
         <div class="project__meta">
-          <span class="tag tag--progress" data-i18n="projects.academic">Académico</span>
-          <span class="project__index">06</span>
+          <span class="tag tag--muted" data-i18n="tag.academic">Académico</span>
+          <span class="project__index">14</span>
         </div>
-        <h3 class="project__title">VetCare</h3>
-        <p class="project__desc" data-i18n="projects.p2.desc">Aplicación de gestión veterinaria desarrollada con Spring Boot y PostgreSQL. Administra información de veterinarios, pacientes y citas, aplicando restricciones y buenas prácticas de modelado con JPA.</p>
+        <h3 class="project__title" data-i18n="pr.vet.title">VetCare</h3>
+        <p class="project__desc" data-i18n="pr.vet.desc">Aplicación de gestión veterinaria desarrollada con Spring Boot y PostgreSQL. Administra información de veterinarios, pacientes y citas, aplicando restricciones y buenas prácticas de modelado con JPA.</p>
         <div class="project__stack">
           <span class="pill">Spring Boot</span>
           <span class="pill">PostgreSQL</span>
           <span class="pill">JPA</span>
         </div>
-        <a href="https://github.com/dcelcirculo/VetCare" target="_blank" rel="noopener" class="project__link" data-i18n="projects.viewRepo">Ver repositorio ↗</a>
+        <div class="project__foot"><a href="https://github.com/dcelcirculo/VetCare" target="_blank" rel="noopener" class="project__link" data-i18n="pr.vet.link">Ver repositorio ↗</a></div>
       </article>
-
     </div>
   </section>
 
@@ -356,6 +554,6 @@
   <p data-i18n="footer.text">Carolina Gil Rojas — construido con HTML, CSS y JS.</p>
 </footer>
 
-<script src="script.js?v=20261019b"></script>
+<script src="script.js?v=20261130"></script>
 </body>
 </html>
