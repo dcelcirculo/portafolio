@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=20261207c">
+<link rel="stylesheet" href="style.css?v=20261207d">
 </head>
 <body>
 
@@ -116,6 +116,7 @@
           <span class="chip">JPA</span>
           <span class="chip" data-i18n="skills.jwt">Autenticación JWT</span>
           <span class="chip">Flask</span>
+          <span class="chip">Django</span>
         </div>
       </div>
       <div class="skills__group">
@@ -314,6 +315,29 @@
           <span class="tag tag--live" data-i18n="tag.live">En producción</span>
           <span class="project__index">05</span>
         </div>
+        <h3 class="project__title" data-i18n="pr.pagos.title">Pagos de casa · registro familiar de pagos</h3>
+        <p class="project__desc" data-i18n="pr.pagos.desc">Aplicación para que una familia registre y consulte los pagos de los servicios de la casa, que antes quedaban sueltos como fotos en un chat de WhatsApp.</p>
+        <ul class="project__features">
+          <li data-i18n="pr.pagos.f1">Importación del historial desde las fotos del chat, con revisión antes de contabilizar: 53 pagos y 64 comprobantes organizados.</li>
+          <li data-i18n="pr.pagos.f2">Cada mes muestra qué está pagado y qué falta; pagos completos o por abonos con su comprobante.</li>
+          <li data-i18n="pr.pagos.f3">Comprobantes privados, detección de fotos duplicadas y roles de administradora y familiares; se instala en el celular.</li>
+        </ul>
+        <div class="project__stack">
+          <span class="pill">Python</span>
+          <span class="pill">Django</span>
+          <span class="pill">PostgreSQL</span>
+          <span class="pill">Gunicorn</span>
+          <span class="pill">Docker</span>
+          <span class="pill">Cloudflare Tunnel</span>
+          <span class="pill">PWA</span>
+        </div>
+        <div class="project__foot"><a href="https://pagos.vektova.com" target="_blank" rel="noopener" class="project__link" data-i18n="pr.pagos.link">Ver app ↗</a> <span class="project__private" data-i18n="projects.private">🔒 Código privado</span></div>
+      </article>
+      <article class="project">
+        <div class="project__meta">
+          <span class="tag tag--live" data-i18n="tag.live">En producción</span>
+          <span class="project__index">06</span>
+        </div>
         <h3 class="project__title" data-i18n="pr.cont.title">Sistema Contable Local</h3>
         <p class="project__desc" data-i18n="pr.cont.desc">Sistema de contabilidad y facturación a la medida para un cliente: un pequeño negocio de servicios en Estados Unidos. Funciona sin internet, en la red local, y se usa desde la computadora o el celular.</p>
         <ul class="project__features">
@@ -339,7 +363,7 @@
       <article class="project">
         <div class="project__meta">
           <span class="tag tag--live" data-i18n="tag.live">En producción</span>
-          <span class="project__index">06</span>
+          <span class="project__index">07</span>
         </div>
         <h3 class="project__title" data-i18n="pr.interp.title">Interpreter Assistant</h3>
         <p class="project__desc" data-i18n="pr.interp.desc">Plataforma a la medida para un cliente que trabaja como intérprete independiente. Empezó como un extractor de citas de los portales de las agencias y creció a un asistente de agenda y kilometraje.</p>
@@ -366,7 +390,7 @@
       <article class="project">
         <div class="project__meta">
           <span class="tag tag--live" data-i18n="tag.live">En producción</span>
-          <span class="project__index">07</span>
+          <span class="project__index">08</span>
         </div>
         <h3 class="project__title" data-i18n="pr.vektova.title">Vektova AI Agency · sitio web</h3>
         <p class="project__desc" data-i18n="pr.vektova.desc">La página de mi agencia de desarrollo: servicios para pequeños negocios, proyectos realizados y contacto directo.</p>
@@ -383,8 +407,32 @@
       </article>
       <article class="project">
         <div class="project__meta">
+          <span class="tag tag--progress" data-i18n="tag.progress">En desarrollo</span>
+          <span class="project__index">09</span>
+        </div>
+        <h3 class="project__title" data-i18n="pr.vekclock.title">VekClock · control de horas</h3>
+        <p class="project__desc" data-i18n="pr.vekclock.desc">Servicio web para que negocios pequeños registren las horas de sus empleados sin tarjetas de papel. Hoy está en fase de diseño: arquitectura, modelo de datos, reglas de cálculo y plan por fases ya definidos.</p>
+        <ul class="project__features">
+          <li data-i18n="pr.vekclock.f1">Reemplaza la tarjeta semanal: entradas y salidas, horas regulares y extra, descansos y redondeo calculados solos.</li>
+          <li data-i18n="pr.vekclock.f2">Modo kiosko, funcionamiento sin conexión, correcciones del supervisor y reportes para nómina.</li>
+          <li data-i18n="pr.vekclock.f3">Varias empresas en una sola instalación, con planes gratis, básico y pro.</li>
+        </ul>
+        <div class="project__stack">
+          <span class="pill">Python</span>
+          <span class="pill">FastAPI</span>
+          <span class="pill">SQLAlchemy</span>
+          <span class="pill">Alembic</span>
+          <span class="pill">React</span>
+          <span class="pill">TypeScript</span>
+          <span class="pill">PWA</span>
+          <span class="pill">Docker</span>
+        </div>
+        <div class="project__foot"><span class="project__private" data-i18n="projects.private">🔒 Código privado</span></div>
+      </article>
+      <article class="project">
+        <div class="project__meta">
           <span class="tag tag--live" data-i18n="tag.use">En uso</span>
-          <span class="project__index">08</span>
+          <span class="project__index">10</span>
         </div>
         <h3 class="project__title" data-i18n="pr.portal.title">Portal de clientes · Vektova</h3>
         <p class="project__desc" data-i18n="pr.portal.desc">El portal con el que trabajo con mis clientes: les comparto cotizaciones, archivos y avances con un link privado, y llevo sus pagos.</p>
@@ -407,7 +455,7 @@
       <article class="project">
         <div class="project__meta">
           <span class="tag tag--live" data-i18n="tag.live">En producción</span>
-          <span class="project__index">09</span>
+          <span class="project__index">11</span>
         </div>
         <h3 class="project__title" data-i18n="pr.logo.title">Logo Stamp</h3>
         <p class="project__desc" data-i18n="pr.logo.desc">Aplicación web para poner tu logo en tus fotos en segundos. Nació de la herramienta que hice para Styled by Yurihanna.</p>
@@ -425,7 +473,7 @@
       <article class="project">
         <div class="project__meta">
           <span class="tag tag--live" data-i18n="tag.use">En uso</span>
-          <span class="project__index">10</span>
+          <span class="project__index">12</span>
         </div>
         <h3 class="project__title" data-i18n="pr.agentes.title">Equipo de agentes de IA · InvitaYa</h3>
         <p class="project__desc" data-i18n="pr.agentes.desc">Equipo de agentes que maneja la operación de mi tienda de invitaciones digitales en Etsy, con un panel donde apruebo cada paso.</p>
@@ -450,7 +498,7 @@
       <article class="project">
         <div class="project__meta">
           <span class="tag tag--live" data-i18n="tag.live">En producción</span>
-          <span class="project__index">11</span>
+          <span class="project__index">13</span>
         </div>
         <h3 class="project__title" data-i18n="pr.juegos.title">Juegos de escape y Novena · InvitaYa</h3>
         <p class="project__desc" data-i18n="pr.juegos.desc">Juegos digitales para jugar en familia en Navidad y Año Nuevo (escapes, Amigo Secreto con retos, ¿Quién se robó los regalos?) y una Novena de Aguinaldos web con identidad colombiana, con compra en línea y diploma al final.</p>
@@ -473,7 +521,7 @@
       <article class="project">
         <div class="project__meta">
           <span class="tag tag--live" data-i18n="tag.live">En producción</span>
-          <span class="project__index">12</span>
+          <span class="project__index">14</span>
         </div>
         <h3 class="project__title" data-i18n="pr.invitaya.title">InvitaYa · tienda de invitaciones digitales</h3>
         <p class="project__desc" data-i18n="pr.invitaya.desc">Mi marca de invitaciones digitales editables en español para bodas, quinceañeras y baby shower, con su propia página además de la tienda en Etsy.</p>
@@ -491,7 +539,7 @@
       <article class="project">
         <div class="project__meta">
           <span class="tag tag--progress" data-i18n="tag.proto">Prototipo</span>
-          <span class="project__index">13</span>
+          <span class="project__index">15</span>
         </div>
         <h3 class="project__title" data-i18n="pr.voice.title">VoiceBridge</h3>
         <p class="project__desc" data-i18n="pr.voice.desc">Transcripción y traducción en vivo inglés ↔ español que corre 100% en mi computador, sin enviar audio a la nube.</p>
@@ -513,7 +561,7 @@
       <article class="project">
         <div class="project__meta">
           <span class="tag tag--live" data-i18n="tag.use">En uso</span>
-          <span class="project__index">14</span>
+          <span class="project__index">16</span>
         </div>
         <h3 class="project__title" data-i18n="pr.boveda.title">Bóveda</h3>
         <p class="project__desc" data-i18n="pr.boveda.desc">Gestor de contraseñas local para guardar las claves y accesos de todos mis proyectos y clientes.</p>
@@ -540,7 +588,7 @@
       <article class="project">
         <div class="project__meta">
           <span class="tag tag--live" data-i18n="tag.use">En uso</span>
-          <span class="project__index">15</span>
+          <span class="project__index">17</span>
         </div>
         <h3 class="project__title" data-i18n="pr.alacena.title">Alacena</h3>
         <p class="project__desc" data-i18n="pr.alacena.desc">App de inventario de despensa y lista de mercado, organizada por pasillos de supermercado.</p>
@@ -564,7 +612,7 @@
       <article class="project">
         <div class="project__meta">
           <span class="tag tag--muted" data-i18n="tag.academic">Académico</span>
-          <span class="project__index">16</span>
+          <span class="project__index">18</span>
         </div>
         <h3 class="project__title" data-i18n="pr.hotel.title">Hotel Management System</h3>
         <p class="project__desc" data-i18n="pr.hotel.desc">Sistema de gestión hotelera construido en Java con Spring Boot, siguiendo arquitectura en capas: entidades, repositorios, servicios y controladores. Incluye manejo de habitaciones, huéspedes, reservas y servicios adicionales.</p>
@@ -581,7 +629,7 @@
       <article class="project">
         <div class="project__meta">
           <span class="tag tag--muted" data-i18n="tag.academic">Académico</span>
-          <span class="project__index">17</span>
+          <span class="project__index">19</span>
         </div>
         <h3 class="project__title" data-i18n="pr.vet.title">VetCare</h3>
         <p class="project__desc" data-i18n="pr.vet.desc">Aplicación de gestión veterinaria desarrollada con Spring Boot y PostgreSQL. Administra información de veterinarios, pacientes y citas, aplicando restricciones y buenas prácticas de modelado con JPA.</p>
@@ -623,6 +671,6 @@
   <p data-i18n="footer.text">Carolina Gil Rojas — construido con HTML, CSS y JS.</p>
 </footer>
 
-<script src="script.js?v=20261207c"></script>
+<script src="script.js?v=20261207d"></script>
 </body>
 </html>
