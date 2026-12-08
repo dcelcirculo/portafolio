@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=20261207b">
+<link rel="stylesheet" href="style.css?v=20261207c">
 </head>
 <body>
 
@@ -115,6 +115,7 @@
           <span class="chip">Spring Boot</span>
           <span class="chip">JPA</span>
           <span class="chip" data-i18n="skills.jwt">Autenticación JWT</span>
+          <span class="chip">Flask</span>
         </div>
       </div>
       <div class="skills__group">
@@ -201,8 +202,8 @@
     <h2 class="section__title" data-i18n="projects.title">Proyectos</h2>
     <p class="section__subtitle" data-i18n="projects.subtitle">Software real para clientes, productos propios y proyectos académicos. El código de los proyectos reales es privado porque maneja datos de clientes.</p>
 
-    <h3 class="projects__group" data-i18n="group.client">Para clientes</h3>
-    <p class="projects__group-desc" data-i18n="group.client.desc">Desarrollos a la medida que hoy usan negocios reales.</p>
+    <h3 class="projects__group" data-i18n="group.featured">Casos destacados</h3>
+    <p class="projects__group-desc" data-i18n="group.featured.desc">Tres proyectos reales contados de principio a fin: el problema, lo que construí y el resultado.</p>
     <div class="projects">
       <article class="project">
         <div class="project__meta">
@@ -211,12 +212,12 @@
         </div>
         <h3 class="project__title" data-i18n="pr.esm.title">Sistema de Inventario y Ventas · Esmeralda Makeup</h3>
         <p class="project__desc" data-i18n="pr.esm.desc">Producto web instalable que licencio a pequeñas empresas: cada cliente lo tiene en su propio servidor, con su dominio y su base de datos. En producción desde noviembre de 2026 para Esmeralda Makeup, que compra en Estados Unidos y vende en Guatemala.</p>
-        <ul class="project__features">
-          <li data-i18n="pr.esm.f1">Un solo código para todos los clientes; monedas, impuestos, logo y numeración se configuran desde la interfaz.</li>
-          <li data-i18n="pr.esm.f2">Módulos adicionales (pedidos con anticipo y abonos, descuentos, reportes, tipo de cambio automático) que se activan con una licencia firmada digitalmente.</li>
-          <li data-i18n="pr.esm.f3">Roles de dueña, vendedoras y bodega: cada uno ve solo lo suyo; las vendedoras solo ven quetzales.</li>
-          <li data-i18n="pr.esm.f4">Escaneo de códigos de barras con la cámara del celular y pantallas pensadas primero para celular.</li>
-        </ul>
+        <div class="case">
+          <div class="case__item"><h4 class="case__label" data-i18n="case.l0">El reto</h4><p data-i18n="pr.esm.c0">La dueña vive en Estados Unidos y compra en dólares; sus vendedoras están en Guatemala y venden sobre pedido, en quetzales, con anticipo y abonos. Necesitaba controlar inventario, pedidos y pagos sin que las vendedoras vieran costos en dólares.</p></div>
+          <div class="case__item"><h4 class="case__label" data-i18n="case.l1">Lo que construí</h4><p data-i18n="pr.esm.c1">Un sistema web pensado para el celular, con roles de dueña, vendedoras y bodega; pedidos con anticipo, abonos y comprobante; escaneo de códigos con la cámara; tipo de cambio automático del Banco de Guatemala y ayuda distinta para cada rol.</p></div>
+          <div class="case__item"><h4 class="case__label" data-i18n="case.l2">Lo más difícil</h4><p data-i18n="pr.esm.c2">Hacerlo como producto y no como desarrollo único: un solo código para todos los clientes, donde monedas, impuestos y numeración se configuran en la base de datos y cada módulo adicional se activa con una licencia firmada digitalmente.</p></div>
+          <div class="case__item"><h4 class="case__label" data-i18n="case.l3">Resultado</h4><p data-i18n="pr.esm.c3">En producción desde noviembre de 2026 en el servidor y el dominio de la clienta. La misma base queda lista para instalarse en otros negocios.</p></div>
+        </div>
         <div class="project__stack">
           <span class="pill">Python</span>
           <span class="pill">FastAPI</span>
@@ -236,12 +237,12 @@
         </div>
         <h3 class="project__title" data-i18n="pr.vel.title">Viajando entre Letras · club de lectura</h3>
         <p class="project__desc" data-i18n="pr.vel.desc">Página web y plataforma para un club de lectura virtual. La página presenta las charlas como un viaje en avión (pases de abordar, counter de check-in, pasaporte lector), y el panel reemplaza lo que la dueña del club llevaba a mano en Telegram.</p>
-        <ul class="project__features">
-          <li data-i18n="pr.vel.f1">Lecturas mensuales, inscripciones y correos automáticos con la guía y el acceso al grupo, que salen solo cuando la dueña los aprueba.</li>
-          <li data-i18n="pr.vel.f2">Pagos y abonos con saldo por lectora, recordatorios de cobro y contabilidad del club.</li>
-          <li data-i18n="pr.vel.f3">Bonos regalo, trueque de libros en vivo y generador de imágenes para redes.</li>
-          <li data-i18n="pr.vel.f4">Manual de marca y sistema de diseño propios; más de 550 pruebas automáticas.</li>
-        </ul>
+        <div class="case">
+          <div class="case__item"><h4 class="case__label" data-i18n="case.l0">El reto</h4><p data-i18n="pr.vel.c0">Sofía manejaba su club de lectura a mano en Telegram: inscripciones, envío de guías y enlaces a los grupos, y los pagos. Muchas lectoras pagan por abonos o cuando pueden, así que llevar las cuentas era difícil.</p></div>
+          <div class="case__item"><h4 class="case__label" data-i18n="case.l1">Lo que construí</h4><p data-i18n="pr.vel.c1">Una página con identidad propia, donde cada charla es un vuelo (pases de abordar, counter de check-in, pasaporte lector), y un panel donde Sofía maneja lecturas, inscripciones, correos, pagos, bonos regalo, trueques y retos de lectura.</p></div>
+          <div class="case__item"><h4 class="case__label" data-i18n="case.l2">Lo más difícil</h4><p data-i18n="pr.vel.c2">Los pagos flexibles: Sofía aprueba la inscripción aunque la lectora deba, el sistema lleva el saldo de cada lectura, carga deudas antiguas y envía recordatorios que ella configura. Ningún correo con guía o enlace sale sin su aprobación.</p></div>
+          <div class="case__item"><h4 class="case__label" data-i18n="case.l3">Resultado</h4><p data-i18n="pr.vel.c3">En línea en viajandoentreletras.com. Lo que antes eran mensajes y cuentas a mano ahora es un panel con estado de cuenta por lectora, respaldado por más de 550 pruebas automáticas.</p></div>
+        </div>
         <div class="project__stack">
           <span class="pill">JavaScript</span>
           <span class="pill">Cloudflare Workers</span>
@@ -256,8 +257,40 @@
       </article>
       <article class="project">
         <div class="project__meta">
-          <span class="tag tag--live" data-i18n="tag.live">En producción</span>
+          <span class="tag tag--live" data-i18n="tag.use">En uso</span>
           <span class="project__index">03</span>
+        </div>
+        <h3 class="project__title" data-i18n="pr.casa.title">Casa Nana · administración de arriendos</h3>
+        <p class="project__desc" data-i18n="pr.casa.desc">Aplicación web para administrar los cinco apartamentos de una casa familiar: la cartera mensual de cada uno, los gastos y el fondo compartido.</p>
+        <div class="case">
+          <div class="case__item"><h4 class="case__label" data-i18n="case.l0">El reto</h4><p data-i18n="pr.casa.c0">En la casa de una señora viven tres de sus hijos con sus familias; otros dos hijos, que viven fuera, aportan una cuota mensual para el mantenimiento de la casa y el cuidado de la abuela. La familia necesitaba saber cuánto entraba, cuánto salía, quién había pagado y quién debía.</p></div>
+          <div class="case__item"><h4 class="case__label" data-i18n="case.l1">Lo que construí</h4><p data-i18n="pr.casa.c1">Cuotas mensuales por apartamento con vencimiento el día 5, pagos parciales y anticipados, libro de caja con gastos y préstamos, comprobantes de pago y reportes en PDF. Cada arrendatario entra a su propio panel y solo ve sus pagos, lo que debe y el saldo del fondo común.</p></div>
+          <div class="case__item"><h4 class="case__label" data-i18n="case.l2">Lo más difícil</h4><p data-i18n="pr.casa.c2">Que las cuentas fueran exactas y confiables entre familiares: cada pago se aplica primero a la deuda más antigua, el libro de caja es auditable y el cierre de mes, las cuotas y los respaldos cifrados corren solos. Incluye doble factor de autenticación, protección CSRF y permisos separados.</p></div>
+          <div class="case__item"><h4 class="case__label" data-i18n="case.l3">Resultado</h4><p data-i18n="pr.casa.c3">En uso en arriendos.vektova.com: la familia tiene una sola fuente, clara para todos, de las entradas y salidas de dinero y de quién está al día.</p></div>
+        </div>
+        <div class="project__stack">
+          <span class="pill">Python</span>
+          <span class="pill">Flask</span>
+          <span class="pill">SQLite</span>
+          <span class="pill">React</span>
+          <span class="pill">TypeScript</span>
+          <span class="pill">Vite</span>
+          <span class="pill">Gunicorn</span>
+          <span class="pill">Docker</span>
+          <span class="pill">Cloudflare Tunnel</span>
+          <span class="pill">pytest</span>
+        </div>
+        <div class="project__foot"><a href="https://arriendos.vektova.com" target="_blank" rel="noopener" class="project__link" data-i18n="pr.casa.link">Ver app ↗</a> <span class="project__private" data-i18n="projects.private">🔒 Código privado</span></div>
+      </article>
+    </div>
+
+    <h3 class="projects__group" data-i18n="group.client">Más proyectos para clientes</h3>
+    <p class="projects__group-desc" data-i18n="group.client.desc">Desarrollos a la medida que hoy usan negocios reales.</p>
+    <div class="projects projects--grid">
+      <article class="project">
+        <div class="project__meta">
+          <span class="tag tag--live" data-i18n="tag.live">En producción</span>
+          <span class="project__index">04</span>
         </div>
         <h3 class="project__title" data-i18n="pr.yuri.title">Styled by Yurihanna · web y agenda de citas</h3>
         <p class="project__desc" data-i18n="pr.yuri.desc">Marca, página web bilingüe y agenda de citas para una estudiante de cosmetología en Vancouver, WA.</p>
@@ -275,18 +308,6 @@
           <span class="pill">HTML/CSS</span>
         </div>
         <div class="project__foot"><a href="https://styledbyyurihanna.com" target="_blank" rel="noopener" class="project__link" data-i18n="pr.yuri.link">Ver sitio ↗</a></div>
-      </article>
-      <article class="project">
-        <div class="project__meta">
-          <span class="tag tag--live" data-i18n="tag.use">En uso</span>
-          <span class="project__index">04</span>
-        </div>
-        <h3 class="project__title" data-i18n="pr.casa.title">Casa Nana · administración de arriendos</h3>
-        <p class="project__desc" data-i18n="pr.casa.desc">Aplicación web a la medida para administrar los arriendos de una casa familiar, publicada en su propio subdominio.</p>
-        <div class="project__stack">
-          <span class="pill">Docker</span>
-        </div>
-        <div class="project__foot"><a href="https://arriendos.vektova.com" target="_blank" rel="noopener" class="project__link" data-i18n="pr.casa.link">Ver app ↗</a></div>
       </article>
       <article class="project">
         <div class="project__meta">
@@ -602,6 +623,6 @@
   <p data-i18n="footer.text">Carolina Gil Rojas — construido con HTML, CSS y JS.</p>
 </footer>
 
-<script src="script.js?v=20261207b"></script>
+<script src="script.js?v=20261207c"></script>
 </body>
 </html>

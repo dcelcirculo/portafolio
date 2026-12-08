@@ -639,3 +639,32 @@ ul{ margin:0; padding:0; list-style:none; }
   margin-top: 1.1rem;
 }
 .project__stack{ flex-wrap: wrap; }
+
+/* ============ CASE STUDIES ============ */
+.case{
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.1rem 1.6rem;
+  margin: 0.4rem 0 1.3rem;
+}
+.case__item{
+  border-left: 2px solid var(--accent);
+  padding-left: 0.9rem;
+}
+.case__label{
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin: 0 0 0.35rem;
+}
+.case__item p{
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  line-height: 1.55;
+}
+@media (max-width: 760px){
+  .case{ grid-template-columns: 1fr; }
+}
