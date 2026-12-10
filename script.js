@@ -352,8 +352,8 @@ const badges = [
     title: "Python Backend Developer",
     titleEn: "Python Backend Developer",
     issuer: "DevSenior Code",
-    exp: "Obtenida en dic 2026",
-    expEn: "Earned Dec 2026",
+    exp: "Emitida el 10 dic 2026",
+    expEn: "Issued Dec 10, 2026",
     verify: "https://badgeclaimed.com/app/badges/c1992b55-179c-4754-8bda-fdb10b798aaa"
   },
   {
