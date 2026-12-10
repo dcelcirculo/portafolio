@@ -37,7 +37,7 @@ const translations = {
     "skills.stt": "Voz a texto local (Parakeet)",
     "certs.eyebrow": "// 03 · certificaciones",
     "certs.title": "Cartera de insignias",
-    "certs.subtitle": "Certificaciones emitidas por Certiprof, verificables en Credly.",
+    "certs.subtitle": "Certificaciones de DevSenior Code y Certiprof, cada una verificable en línea.",
     "projects.eyebrow": "// 04 · proyectos",
     "projects.subtitle": "Software real para clientes, productos propios y proyectos académicos. El código de los proyectos reales es privado porque maneja datos de clientes.",
     "projects.title": "Proyectos",
@@ -209,7 +209,7 @@ const translations = {
     "skills.stt": "Local speech-to-text (Parakeet)",
     "certs.eyebrow": "// 03 · certifications",
     "certs.title": "Badge portfolio",
-    "certs.subtitle": "Certifications issued by Certiprof, verifiable on Credly.",
+    "certs.subtitle": "Certifications from DevSenior Code and Certiprof, each verifiable online.",
     "projects.eyebrow": "// 04 · projects",
     "projects.subtitle": "Real software for clients, my own products and academic projects. The code for real projects is private because it handles client data.",
     "projects.title": "Projects",
@@ -348,6 +348,14 @@ const translations = {
 
 /* ===== Datos de certificaciones ===== */
 const badges = [
+  {
+    title: "Python Backend Developer",
+    titleEn: "Python Backend Developer",
+    issuer: "DevSenior Code",
+    exp: "Obtenida en dic 2026",
+    expEn: "Earned Dec 2026",
+    verify: "https://badgeclaimed.com/app/badges/c1992b55-179c-4754-8bda-fdb10b798aaa"
+  },
   {
     title: "Especialista en fundamentos de IA",
     titleEn: "AI Fundamentals Specialist",
