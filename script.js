@@ -7,18 +7,22 @@ const translations = {
     "nav.projects": "Proyectos",
     "nav.contact": "Contáctame",
     "hero.eyebrow": "// hola, soy",
-    "hero.role": "Backend Developer en formación",
-    "hero.lede": "Estudiante de Ingeniería de Software, quinto semestre. Construyo aplicaciones backend con Python (FastAPI) y Java (Spring Boot), con frontends en React y despliegue en Docker. Hoy desarrollo software real para pequeños negocios desde mi agencia, Vektova AI Agency.",
+    "hero.role": "Backend Developer · Python y Java",
+    "hero.lede": "Desarrolladora backend certificada en Python y Java. Construyo aplicaciones backend con Python (FastAPI) y Java (Spring Boot), con frontends en React y despliegue en Docker. Hoy desarrollo software real para pequeños negocios desde mi agencia, Vektova AI Agency.",
     "about.p4": "Hoy trabajo como fundadora de <a href=\"https://vektova.com\" target=\"_blank\" rel=\"noopener\"><strong>Vektova AI Agency</strong></a>, donde desarrollo sitios, plataformas y automatizaciones con IA para pequeños negocios, sobre todo latinos en Estados Unidos.",
     "hero.btnProjects": "Ver proyectos",
     "hero.btnContact": "Contáctame",
     "about.eyebrow": "// 01 · sobre mí",
     "about.title": "De la teoría al backend en producción",
-    "about.p1": 'Soy estudiante de Ingeniería de Software, actualmente en quinto semestre, y complemento mi formación universitaria en <strong>DevSenior Code</strong>, donde curso en paralelo:',
-    "about.li1": "Java AI Backend Developer",
-    "about.li2": "Python AI Backend Developer",
+    "about.p1": 'Estudio Ingeniería de Software en el Politécnico Grancolombiano (hoy en pausa) y sigo formándome en <strong>DevSenior Code</strong>, donde ya completé la ruta Backend en Java y en Python:',
+    "about.li1": "Java Backend Developer",
+    "about.li2": "Python Backend Developer",
+    "about.li5": "Java Full Stack Developer",
+    "about.li6": "Python Full Stack Developer",
     "about.li3": "Máster en IA & Data Science",
     "about.li4": "Desarrollo móvil con Flutter",
+    "about.done": "Completado",
+    "about.now": "En curso:",
     "about.p2": "Me enfoco en construir aplicaciones backend sólidas, con arquitectura en capas y buenas prácticas, y estoy ampliando ese conocimiento hacia inteligencia artificial y desarrollo móvil.",
     "about.p3": "Antes de programar trabajé cerca de 20 años en contabilidad, administración y comercio exterior en empresas familiares en Colombia. Por eso construyo software pensando en cómo lo usa de verdad un negocio: inventarios, ventas, facturación y operación diaria.",
     "skills.eyebrow": "// 02 · habilidades",
@@ -167,9 +171,10 @@ const translations = {
     "projects.personal": "Proyecto personal",
     "contact.eyebrow": "// 05 · contacto",
     "contact.title": "Hablemos",
-    "contact.subtitle": "Abierta a prácticas, primeras oportunidades y proyectos donde pueda seguir creciendo como desarrolladora backend.",
+    "contact.agency": "Mi agencia",
+    "contact.subtitle": "Abierta a oportunidades como desarrolladora backend y a proyectos para pequeños negocios a través de Vektova.",
     "footer.text": "Carolina Gil Rojas — construido con HTML, CSS y JS.",
-    "meta.title": "Carolina Gil Rojas — Backend Developer en formación",
+    "meta.title": "Carolina Gil Rojas — Backend Developer · Python y Java",
     "meta.desc": "Portafolio de Carolina Gil Rojas, desarrolladora backend con Python (FastAPI), Java (Spring Boot), React y Docker."
   },
   en: {
@@ -179,18 +184,22 @@ const translations = {
     "nav.projects": "Projects",
     "nav.contact": "Contact me",
     "hero.eyebrow": "// hi, I'm",
-    "hero.role": "Backend Developer in training",
-    "hero.lede": "Software Engineering student, fifth semester. I build backend applications with Python (FastAPI) and Java (Spring Boot), with React frontends and Docker deployments. Today I build real software for small businesses through my agency, Vektova AI Agency.",
+    "hero.role": "Backend Developer · Python & Java",
+    "hero.lede": "Certified Python and Java backend developer. I build backend applications with Python (FastAPI) and Java (Spring Boot), with React frontends and Docker deployments. Today I build real software for small businesses through my agency, Vektova AI Agency.",
     "about.p4": "Today I run <a href=\"https://vektova.com\" target=\"_blank\" rel=\"noopener\"><strong>Vektova AI Agency</strong></a>, where I build websites, platforms and AI automations for small businesses, mostly Latino-owned businesses in the United States.",
     "hero.btnProjects": "View projects",
     "hero.btnContact": "Contact me",
     "about.eyebrow": "// 01 · about",
     "about.title": "From theory to backend in production",
-    "about.p1": 'I\'m a Software Engineering student, currently in my fifth semester, and I complement my university studies at <strong>DevSenior Code</strong>, where I\'m taking:',
-    "about.li1": "Java AI Backend Developer",
-    "about.li2": "Python AI Backend Developer",
+    "about.p1": 'I study Software Engineering at Politécnico Grancolombiano (currently on hold) and keep training at <strong>DevSenior Code</strong>, where I have completed the Backend track in Java and Python:',
+    "about.li1": "Java Backend Developer",
+    "about.li2": "Python Backend Developer",
+    "about.li5": "Java Full Stack Developer",
+    "about.li6": "Python Full Stack Developer",
     "about.li3": "Master's in AI & Data Science",
     "about.li4": "Mobile development with Flutter",
+    "about.done": "Completed",
+    "about.now": "In progress:",
     "about.p2": "I focus on building solid backend applications with layered architecture and good practices, and I'm expanding that knowledge toward artificial intelligence and mobile development.",
     "about.p3": "Before programming, I spent about 20 years in accounting, administration and import/export at family businesses in Colombia. That's why I build software around how a business actually runs: inventory, sales, invoicing and day-to-day operations.",
     "skills.eyebrow": "// 02 · skills",
@@ -339,9 +348,10 @@ const translations = {
     "projects.personal": "Personal project",
     "contact.eyebrow": "// 05 · contact",
     "contact.title": "Let's talk",
-    "contact.subtitle": "Open to internships, first opportunities and projects where I can keep growing as a backend developer.",
+    "contact.agency": "My agency",
+    "contact.subtitle": "Open to backend developer roles and to projects for small businesses through Vektova.",
     "footer.text": "Carolina Gil Rojas — built with HTML, CSS and JS.",
-    "meta.title": "Carolina Gil Rojas — Backend Developer in training",
+    "meta.title": "Carolina Gil Rojas — Backend Developer · Python & Java",
     "meta.desc": "Portfolio of Carolina Gil Rojas, backend developer working with Python (FastAPI), Java (Spring Boot), React and Docker."
   }
 };
@@ -459,11 +469,11 @@ function getTerminalLines(lang){
   return lang === "en" ? [
     { prompt: "$ whoami", output: "Carolina Gil Rojas" },
     { prompt: "$ stack --list", output: "Python · FastAPI · Java · Spring Boot · React · Docker" },
-    { prompt: "$ status", output: "Backend Developer in training" }
+    { prompt: "$ status", output: "Backend Developer · Python & Java" }
   ] : [
     { prompt: "$ whoami", output: "Carolina Gil Rojas" },
     { prompt: "$ stack --list", output: "Python · FastAPI · Java · Spring Boot · React · Docker" },
-    { prompt: "$ status", output: "Backend Developer en formación" }
+    { prompt: "$ status", output: "Backend Developer · Python y Java" }
   ];
 }
 

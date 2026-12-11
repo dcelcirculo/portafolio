@@ -370,6 +370,23 @@ ul{ margin:0; padding:0; list-style:none; }
   border-radius: var(--radius-sm);
 }
 .about__list li::before{ content: "▸ "; color: var(--accent); }
+.about__list li.is-done{ background: var(--accent-2-soft); }
+.about__list li.is-done::before{ content: "✓ "; color: var(--accent-2); font-weight: 700; }
+.about__list li em{
+  display: block;
+  font-style: normal;
+  font-size: 0.72rem;
+  color: var(--accent-2);
+  margin-top: 0.15rem;
+}
+.about__now{
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-muted);
+  margin: 0 0 -0.6rem;
+}
 
 /* ============ SKILLS ============ */
 .skills{
@@ -568,7 +585,7 @@ ul{ margin:0; padding:0; list-style:none; }
 /* ============ CONTACT ============ */
 .contact__grid{
   display:grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(4, 1fr);
   gap: 1rem;
 }
 .contact__card{
@@ -603,7 +620,7 @@ ul{ margin:0; padding:0; list-style:none; }
   .about__list{ grid-template-columns: 1fr; }
   .skills{ grid-template-columns: repeat(2, 1fr); }
   .badges__row{ grid-template-columns: repeat(2, 1fr); }
-  .contact__grid{ grid-template-columns: 1fr; }
+  .contact__grid{ grid-template-columns: repeat(2, 1fr); }
 }
 
 @media (max-width: 700px){
