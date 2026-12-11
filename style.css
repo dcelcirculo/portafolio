@@ -400,7 +400,7 @@ ul{ margin:0; padding:0; list-style:none; }
 /* ============ BADGES ============ */
 .badges{
   display:grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 1.1rem;
 }
 .badge-card{
@@ -408,8 +408,23 @@ ul{ margin:0; padding:0; list-style:none; }
   border: 1px solid var(--border);
   border-radius: var(--radius);
   padding: 1.4rem 1.2rem;
+  text-align: center;
   transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
 }
+.badge-card__media{
+  display: flex;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+.badge-card__img{
+  width: 150px;
+  height: 150px;
+  object-fit: contain;
+  display: block;
+  filter: drop-shadow(0 8px 14px rgba(20,22,28,0.12));
+  transition: transform 0.25s ease;
+}
+.badge-card:hover .badge-card__img{ transform: scale(1.04); }
 .badge-card:hover{
   transform: translateY(-4px);
   box-shadow: 0 16px 32px -18px rgba(20,22,28,0.18);
@@ -597,7 +612,9 @@ ul{ margin:0; padding:0; list-style:none; }
 
 @media (max-width: 560px){
   .skills{ grid-template-columns: 1fr 1fr; }
-  .badges{ grid-template-columns: 1fr; }
+  .badges{ grid-template-columns: repeat(2, 1fr); gap: 0.8rem; }
+  .badge-card{ padding: 1.1rem 0.8rem; }
+  .badge-card__img{ width: 112px; height: 112px; }
 }
 
 /* ============ PROJECT GROUPS ============ */

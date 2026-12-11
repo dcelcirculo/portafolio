@@ -354,7 +354,8 @@ const badges = [
     issuer: "DevSenior Code",
     exp: "Emitida el 10 dic 2026",
     expEn: "Issued Dec 10, 2026",
-    verify: "https://badgeclaimed.com/app/badges/c1992b55-179c-4754-8bda-fdb10b798aaa"
+    verify: "https://badgeclaimed.com/app/badges/c1992b55-179c-4754-8bda-fdb10b798aaa",
+    image: "https://d2wpx7yfzfl6x2.cloudfront.net/badge-images/b6ef1dd2-7e86-45ce-9963-4744f1402e99_0d0267ccc3804d54b538594618363b64.png"
   },
   {
     title: "Especialista en fundamentos de IA",
@@ -362,7 +363,8 @@ const badges = [
     issuer: "Certiprof",
     exp: "Vence 1 jul 2029",
     expEn: "Expires Jul 1, 2029",
-    verify: "https://www.credly.com/badges/03bd6e26-4c6e-49da-a0ce-66813986c289/public_url"
+    verify: "https://www.credly.com/badges/03bd6e26-4c6e-49da-a0ce-66813986c289/public_url",
+    image: "https://images.credly.com/size/340x340/images/4f9745d7-4fbc-406c-9517-9cddf77ca027/blob"
   },
   {
     title: "Python Junior Developer",
@@ -370,7 +372,8 @@ const badges = [
     issuer: "Certiprof",
     exp: "Vence 17 jun 2029",
     expEn: "Expires Jun 17, 2029",
-    verify: "https://www.credly.com/badges/825ddf95-21c2-4a5f-bdfb-b3937119dd67/public_url"
+    verify: "https://www.credly.com/badges/825ddf95-21c2-4a5f-bdfb-b3937119dd67/public_url",
+    image: "https://images.credly.com/size/340x340/images/2990d964-efad-4f25-bc49-e62ef9ee9061/blob"
   },
   {
     title: "Java Backend Developer",
@@ -378,7 +381,8 @@ const badges = [
     issuer: "Certiprof",
     exp: "Vence 20 mar 2029",
     expEn: "Expires Mar 20, 2029",
-    verify: "https://www.credly.com/badges/3f3d11fd-27bd-4c50-a9c3-533f1a947d6f/public_url"
+    verify: "https://www.credly.com/badges/3f3d11fd-27bd-4c50-a9c3-533f1a947d6f/public_url",
+    image: "https://images.credly.com/size/340x340/images/6013e2c6-f2d2-476c-8ee6-cab2801a0959/blob"
   },
   {
     title: "Flutter Junior Developer",
@@ -386,7 +390,8 @@ const badges = [
     issuer: "Certiprof",
     exp: "Vence 10 mar 2029",
     expEn: "Expires Mar 10, 2029",
-    verify: "https://www.credly.com/badges/20aace96-1fd3-4f92-8829-dc312c05a34a/public_url"
+    verify: "https://www.credly.com/badges/20aace96-1fd3-4f92-8829-dc312c05a34a/public_url",
+    image: "https://images.credly.com/size/340x340/images/30b55176-2501-45c8-a2cf-7fe941166c3e/blob"
   },
   {
     title: "Java Junior Developer",
@@ -394,7 +399,8 @@ const badges = [
     issuer: "Certiprof",
     exp: "Vence 21 oct 2028",
     expEn: "Expires Oct 21, 2028",
-    verify: "https://www.credly.com/badges/5c1dec64-37bc-4ea9-9399-3582ce59d169/public_url"
+    verify: "https://www.credly.com/badges/5c1dec64-37bc-4ea9-9399-3582ce59d169/public_url",
+    image: "https://images.credly.com/size/340x340/images/93627818-e8f8-4885-b9d3-58baa3f33728/blob"
   }
 ];
 
@@ -407,15 +413,24 @@ function renderBadges(lang){
   const grid = document.getElementById("badges-grid");
   if(!grid) return;
   const verifyLabel = lang === "en" ? "Verify badge ↗" : "Verificar insignia ↗";
-  grid.innerHTML = badges.map(b => `
+  grid.innerHTML = badges.map(b => {
+    const title = lang === "en" ? b.titleEn : b.title;
+    const visual = b.image
+      ? `<img class="badge-card__img" src="${b.image}" alt="${title} · ${b.issuer}" loading="lazy" width="160" height="160">`
+      : badgeIcon;
+    const media = b.verify
+      ? `<a class="badge-card__media" href="${b.verify}" target="_blank" rel="noopener" aria-label="${verifyLabel} ${title}">${visual}</a>`
+      : `<div class="badge-card__media">${visual}</div>`;
+    return `
     <div class="badge-card reveal is-visible">
-      ${badgeIcon}
-      <p class="badge-card__title">${lang === "en" ? b.titleEn : b.title}</p>
+      ${media}
+      <p class="badge-card__title">${title}</p>
       <p class="badge-card__issuer">${b.issuer}</p>
       <p class="badge-card__exp">${lang === "en" ? b.expEn : b.exp}</p>
       ${b.verify ? `<a class="badge-card__verify" href="${b.verify}" target="_blank" rel="noopener">${verifyLabel}</a>` : ""}
     </div>
-  `).join("");
+  `;
+  }).join("");
 }
 
 /* ===== Animación de terminal ===== */
