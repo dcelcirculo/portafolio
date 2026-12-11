@@ -350,6 +350,7 @@ const translations = {
 const badges = [
   {
     title: "Python Backend Developer",
+    category: "python",
     titleEn: "Python Backend Developer",
     issuer: "DevSenior Code",
     exp: "Emitida el 10 dic 2026",
@@ -359,6 +360,7 @@ const badges = [
   },
   {
     title: "Especialista en fundamentos de IA",
+    category: "ia",
     titleEn: "AI Fundamentals Specialist",
     issuer: "Certiprof",
     exp: "Vence 1 jul 2029",
@@ -368,6 +370,7 @@ const badges = [
   },
   {
     title: "Python Junior Developer",
+    category: "python",
     titleEn: "Python Junior Developer",
     issuer: "Certiprof",
     exp: "Vence 17 jun 2029",
@@ -377,6 +380,7 @@ const badges = [
   },
   {
     title: "Java Backend Developer",
+    category: "java",
     titleEn: "Java Backend Developer",
     issuer: "Certiprof",
     exp: "Vence 20 mar 2029",
@@ -386,6 +390,7 @@ const badges = [
   },
   {
     title: "Flutter Junior Developer",
+    category: "mobile",
     titleEn: "Flutter Junior Developer",
     issuer: "Certiprof",
     exp: "Vence 10 mar 2029",
@@ -395,6 +400,7 @@ const badges = [
   },
   {
     title: "Java Junior Developer",
+    category: "java",
     titleEn: "Java Junior Developer",
     issuer: "Certiprof",
     exp: "Vence 21 oct 2028",
@@ -413,7 +419,7 @@ function renderBadges(lang){
   const grid = document.getElementById("badges-grid");
   if(!grid) return;
   const verifyLabel = lang === "en" ? "Verify badge ↗" : "Verificar insignia ↗";
-  grid.innerHTML = badges.map(b => {
+  const card = b => {
     const title = lang === "en" ? b.titleEn : b.title;
     const visual = b.image
       ? `<img class="badge-card__img" src="${b.image}" alt="${title} · ${b.issuer}" loading="lazy" width="160" height="160">`
@@ -430,6 +436,21 @@ function renderBadges(lang){
       ${b.verify ? `<a class="badge-card__verify" href="${b.verify}" target="_blank" rel="noopener">${verifyLabel}</a>` : ""}
     </div>
   `;
+  };
+  const groups = [
+    { id: "python", es: "Python", en: "Python" },
+    { id: "java", es: "Java", en: "Java" },
+    { id: "mobile", es: "Mobile", en: "Mobile" },
+    { id: "ia", es: "Inteligencia artificial", en: "Artificial intelligence" }
+  ];
+  grid.innerHTML = groups.map(g => {
+    const items = badges.filter(b => b.category === g.id);
+    if(!items.length) return "";
+    return `
+    <div class="badges__group">
+      <h3 class="badges__group-title">${lang === "en" ? g.en : g.es}</h3>
+      <div class="badges__row">${items.map(card).join("")}</div>
+    </div>`;
   }).join("");
 }
 

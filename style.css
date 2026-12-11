@@ -399,7 +399,20 @@ ul{ margin:0; padding:0; list-style:none; }
 
 /* ============ BADGES ============ */
 .badges{
-  display:grid;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+.badges__group-title{
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin: 0 0 0.9rem;
+}
+.badges__row{
+  display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 1.1rem;
 }
@@ -589,7 +602,7 @@ ul{ margin:0; padding:0; list-style:none; }
   .hero{ grid-template-columns: 1fr; padding-top: 2.5rem; }
   .about__list{ grid-template-columns: 1fr; }
   .skills{ grid-template-columns: repeat(2, 1fr); }
-  .badges{ grid-template-columns: repeat(2, 1fr); }
+  .badges__row{ grid-template-columns: repeat(2, 1fr); }
   .contact__grid{ grid-template-columns: 1fr; }
 }
 
@@ -612,7 +625,7 @@ ul{ margin:0; padding:0; list-style:none; }
 
 @media (max-width: 560px){
   .skills{ grid-template-columns: 1fr 1fr; }
-  .badges{ grid-template-columns: repeat(2, 1fr); gap: 0.8rem; }
+  .badges__row{ grid-template-columns: repeat(2, 1fr); gap: 0.8rem; }
   .badge-card{ padding: 1.1rem 0.8rem; }
   .badge-card__img{ width: 112px; height: 112px; }
 }
