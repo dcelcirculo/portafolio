@@ -14,7 +14,7 @@ const translations = {
     "hero.btnContact": "Contáctame",
     "about.eyebrow": "// 01 · sobre mí",
     "about.title": "De la teoría al backend en producción",
-    "about.p1": 'Estudio Ingeniería de Software en el Politécnico Grancolombiano (hoy en pausa) y sigo formándome en <strong>DevSenior Code</strong>, donde ya completé la ruta Backend en Java y en Python:',
+    "about.p1": 'Estudio Ingeniería de Software en el Politécnico Grancolombiano (hoy en pausa) y sigo formándome en <strong>DevSenior Code</strong>, donde ya completé la ruta Backend en Java y en Python, y la ruta Full Stack en Java:',
     "about.li1": "Java Backend Developer",
     "about.li2": "Python Backend Developer",
     "about.li5": "Java Full Stack Developer",
@@ -215,7 +215,7 @@ const translations = {
     "hero.btnContact": "Contact me",
     "about.eyebrow": "// 01 · about",
     "about.title": "From theory to backend in production",
-    "about.p1": 'I study Software Engineering at Politécnico Grancolombiano (currently on hold) and keep training at <strong>DevSenior Code</strong>, where I have completed the Backend track in Java and Python:',
+    "about.p1": 'I study Software Engineering at Politécnico Grancolombiano (currently on hold) and keep training at <strong>DevSenior Code</strong>, where I have completed the Backend track in Java and Python, and the Full Stack track in Java:',
     "about.li1": "Java Backend Developer",
     "about.li2": "Python Backend Developer",
     "about.li5": "Java Full Stack Developer",
@@ -406,6 +406,16 @@ const translations = {
 
 /* ===== Datos de certificaciones ===== */
 const badges = [
+  {
+    title: "Java Full Stack Developer",
+    titleEn: "Java Full Stack Developer",
+    category: "java",
+    issuer: "DevSenior Code",
+    exp: "Emitida el 18 dic 2026",
+    expEn: "Issued Dec 18, 2026",
+    verify: "https://badgeclaimed.com/app/badges/f32e930c-3bcd-48ce-a1a9-52671290fc46",
+    image: "https://d2wpx7yfzfl6x2.cloudfront.net/badge-images/8fbbf7a1-1186-492e-bc74-526a69176776_071bbef81c3640ee9cf324f70989bf59.png"
+  },
   {
     title: "Python Backend Developer",
     category: "python",
